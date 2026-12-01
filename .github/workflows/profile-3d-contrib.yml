@@ -24,8 +24,8 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
-          git config user.name github-actions
-          git config user.email github-actions@github.com
+          git config user.name Soniya-09
+          git config user.email pawarsoniya0209@gmail.com
           git add profile-3d-contrib/
           if git diff --cached --quiet; then
             echo "Contribution images are already up to date."

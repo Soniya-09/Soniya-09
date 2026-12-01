@@ -27,5 +27,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
+          author: Soniya-09 <pawarsoniya0209@gmail.com>
+          committer: Soniya-09 <pawarsoniya0209@gmail.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
